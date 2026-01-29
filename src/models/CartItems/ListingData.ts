@@ -1,0 +1,30 @@
+export interface ListingData {
+  id: number;
+  listing_id: string;
+  title: string;
+  description: string;
+  mobile_no: string;
+  whatsapp_no: string;
+  email_id: string;
+  gender: string;
+  slug: string;
+  gst: string;
+  address_line1: string;
+  address_line2: string;
+  city: string;
+  state: string;
+  postal_code: string;
+  country: string;
+  latitude: number | null;
+  longitude: number | null;
+  google_map_url: string;
+  tags: string;
+  features: string;
+  details: string;
+  date_joined: string;
+  status: number;
+  approval_status: string;
+  remark: string;
+  client: number;
+  bus_category: number;
+}
